@@ -11,6 +11,7 @@ Homo sapiens, Pan troglodytes, Bos taurus, Mus musculus, Gallus gallus, Danio re
 3. Neighbor-Joining tree built (Maximum Composite Likelihood distances, 500 bootstrap replicates), using 1st and 2nd codon positions (1,036 sites).
 4. Tree rooted on Danio rerio.
 
+![NJ tree](NJ_codon12_rooted_named.png)
 ## Results
 - Human and chimpanzee group together (bootstrap 100).
 - Chicken groups with the mammals (bootstrap 99); zebrafish is the outgroup.
